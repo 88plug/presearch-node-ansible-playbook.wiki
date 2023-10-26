@@ -14,7 +14,7 @@ This Ansible playbook is designed to run a series of benchmark tests on servers.
 ## Execution Steps:
 
 1. Clone this repository.
-2. Update your inventory file or specify the target hosts.
+2. Update hosts.ini and change the target hosts.
 3. Run the playbook using:
    ```bash
    ansible-playbook -i hosts.ini benchmark.yml 
